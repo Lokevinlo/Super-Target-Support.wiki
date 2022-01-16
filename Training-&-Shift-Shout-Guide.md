@@ -16,10 +16,10 @@ _**Training:**_
 
 _________________________________________________________________________________________________________________________________________
 
-**_Shift:_**
+_**Shift:**_
 
-**Start Shift: **
+**Start Shift:**
 * (SHIFT) | Hosted by (username) | Hello, everyone! I’m elated to announce that I’ll be hosting a shift at the store. Intern Staff Member, Assistant Supervisors, Store Supervisors, and Assistant Managers have a chance of getting promoted. 
 
-**Concluded: **
+**Concluded:**
 * (SHIFT) Hosted by (username) | The shift has unfortunately concluded. Congratulations to everyone who was promoted! The store is still open for both guests and staff members.
