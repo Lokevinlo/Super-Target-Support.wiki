@@ -1,14 +1,14 @@
 **Training & Shift Shout Guide**
 
-**_Training:_**
+_**Training:**_
 
-**No SafeChat: **
+**No SafeChat:**
 * (TRAINING) | Hosted by (username) | A training session will be starting at the Training Center in () minutes. Trainee Staff Members, Junior Staff Members, and Senior Staff Members have a chance of getting promoted.
 
-**SafeChat: **
+**SafeChat:**
 * (TRAINING) | Hosted by (username) | A training session will be starting at the Training Center momentarily. Trainee Staff Members, Junior Staff Members, and Senior Staff Members have a chance of getting promoted.
 
-**Started: **
+**Started:**
 * (TRAINING) | Hosted by (username) | The training session is now locked. There are plenty of opportunities in the future if you could not attend. In the meanwhile, why not head down to the cafe and purchase a refreshing drink?
 
 **Concluded:**
