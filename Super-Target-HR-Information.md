@@ -21,7 +21,5 @@ Conduct as an HR
 2. Rule Breaking at Other Establishments
 
 * Please remember that trolling, exploiting, or some sort of rule breaking at other establishments, no matter if it’s an alliance group or not, will 
-
 not be tolerated. If you’re caught doing so, you will be punished. You have to follow all rules and regulations when joining Roblox games other than 
-
 Super Target Games. Please remember to behave, as it could damage our group’s reputation when breaking rules at other establishments.
